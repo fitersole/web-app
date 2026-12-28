@@ -1456,7 +1456,11 @@
                         <mat-card class="confirmation-card receipt" aria-labelledby="receipt-heading">
                           <mat-card-content>
                             <div class="receipt-brand">
-                              <img src="assets/images/MifosX_logo.png" alt="Mifos X" /><strong>Mifos X</strong>
+                              <img
+                                class="brand-on-light"
+                                src="assets/images/brand/solesolevaki-icon-dark.svg"
+                                [alt]="'APP_NAME' | translate"
+                              /><strong>{{ 'APP_NAME' | translate }}</strong>
                             </div>
                             <div class="receipt-total">
                               <h2 id="receipt-heading">{{ 'labels.heading.Payment Receipt' | translate }}</h2>

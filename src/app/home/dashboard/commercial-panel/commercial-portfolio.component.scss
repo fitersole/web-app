@@ -14,7 +14,7 @@
 
   --portfolio-surface: var(--mat-card-elevated-container-color, #fff);
   --portfolio-ink: var(--mat-app-text-color, #252b33);
-  --portfolio-primary: var(--brand-primary-500, #1074b9);
+  --portfolio-primary: var(--brand-primary-500, #0f6e56);
   --portfolio-border: color-mix(in srgb, var(--portfolio-ink) 16%, transparent);
   --portfolio-tint: color-mix(in srgb, var(--portfolio-primary) 8%, var(--portfolio-surface));
 }

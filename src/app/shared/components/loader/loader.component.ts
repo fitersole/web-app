@@ -7,14 +7,18 @@
  */
 
 import { ChangeDetectionStrategy, Component } from '@angular/core';
-import { LottieComponent, AnimationOptions } from 'ngx-lottie';
+import { TranslatePipe } from '@ngx-translate/core';
 
 @Component({
   selector: 'mifosx-loader',
-  imports: [LottieComponent],
+  imports: [TranslatePipe],
   template: `
     <div class="mifosx-loader-container">
-      <ng-lottie [options]="options" width="250px" height="250px"></ng-lottie>
+      <img
+        class="mifosx-loader-animation"
+        src="assets/images/brand/solesolevaki-loader-dark.svg"
+        [alt]="'labels.text.Loading' | translate"
+      />
     </div>
   `,
   styles: [
@@ -27,12 +31,13 @@ import { LottieComponent, AnimationOptions } from 'ngx-lottie';
         width: 100%;
         background-color: transparent;
       }
+
+      .mifosx-loader-animation {
+        width: 160px;
+        height: 160px;
+      }
     `
   ],
   changeDetection: ChangeDetectionStrategy.OnPush
 })
-export class LoaderComponent {
-  options: AnimationOptions = {
-    path: '/assets/loading_animation.json'
-  };
-}
+export class LoaderComponent {}

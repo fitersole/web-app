@@ -45,7 +45,16 @@ export const BRANDING_API_PATH = '/branding';
  * bright yellow cannot carry white label text without failing WCAG AA.
  */
 export const PRIMARY_COLOR_THEMES: Theme[] = [
-  { id: 'blue', name: 'Blue', primary: '#1074b9', light: '#5ba2ec', dark: '#004989', isDefault: true },
+  // SoleSoleVaki brand colours (see `src/theme/_variables.scss`); the stylesheet fallbacks match.
+  {
+    id: 'solesolevaki',
+    name: 'SoleSoleVaki',
+    primary: '#0f6e56',
+    light: '#96ccb8',
+    dark: '#0a3d2b',
+    isDefault: true
+  },
+  { id: 'blue', name: 'Blue', primary: '#1074b9', light: '#5ba2ec', dark: '#004989' },
   { id: 'green', name: 'Green', primary: '#2e7d32', light: '#7cc47f', dark: '#1b5e20' },
   { id: 'light-green', name: 'Light Green', primary: '#5a7d0c', light: '#c5e1a5', dark: '#3d5600' },
   { id: 'purple', name: 'Purple', primary: '#6a1b9a', light: '#c3a0ea', dark: '#4a148c' },

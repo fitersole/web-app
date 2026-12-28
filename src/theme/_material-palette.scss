@@ -10,15 +10,18 @@
  * The primary hues are CSS custom properties so `ThemeStorageService` can swap
  * the brand colour at runtime. Sass passes `var()` through into the generated
  * `--mat-*` / `--mdc-*` tokens, so Material components follow it without a
- * rebuild; the fallbacks keep the default blue when nothing is set.
+ * rebuild; the fallbacks keep the SoleSoleVaki brand colours when nothing is set.
+ * The brand values themselves live in `_variables.scss`.
  */
+
+@use 'variables' as brand;
 
 /* ############ Light mode palettes ################ */
 
 $primary-palette: (
-  100: var(--brand-primary-100, #5ba2ec),
-  500: var(--brand-primary-500, #1074b9),
-  700: var(--brand-primary-700, #004989),
+  100: var(--brand-primary-100, #{brand.$brand-green-light}),
+  500: var(--brand-primary-500, #{brand.$brand-green}),
+  700: var(--brand-primary-700, #{brand.$brand-deep-green}),
   contrast: (
     100: rgb(0 0 0 / 87%),
     500: white,
@@ -27,9 +30,9 @@ $primary-palette: (
 );
 
 $accent-palette: (
-  100: #e7ffa5,
-  500: #b4d575,
-  700: #83a447,
+  100: brand.$brand-gold-light,
+  500: brand.$brand-gold,
+  700: brand.$brand-gold-dark,
   contrast: (
     100: rgb(0 0 0 / 87%),
     500: rgb(0 0 0 / 87%),
@@ -40,23 +43,25 @@ $accent-palette: (
 /* ############ Dark mode palettes ################ */
 
 $dark-primary-palette: (
-  100: var(--brand-primary-100, #5ba2ec),
-  500: var(--brand-primary-500, #1074b9),
-  700: var(--brand-primary-700, #004989),
+  100: var(--brand-primary-100, #{brand.$brand-green-light}),
+  500: var(--brand-primary-500, #{brand.$brand-green}),
+  700: var(--brand-primary-700, #{brand.$brand-deep-green}),
   contrast: (
-    100: white,
+    // The light green is too pale for white text (1.8:1), so it takes dark text.
+    100: rgb(0 0 0 / 87%),
     500: rgb(255 255 255 / 87%),
     700: rgb(255 255 255 / 87%)
   )
 );
 
 $dark-accent-palette: (
-  100: #e7ffa5,
-  500: #b4d575,
-  700: #83a447,
+  100: brand.$brand-gold-light,
+  500: brand.$brand-gold,
+  700: brand.$brand-gold-dark,
   contrast: (
-    100: white,
-    500: white,
-    700: white
+    // Gold carries dark text in both modes: white on it is only 2.7:1.
+    100: rgb(0 0 0 / 87%),
+    500: rgb(0 0 0 / 87%),
+    700: rgb(0 0 0 / 87%)
   )
 );

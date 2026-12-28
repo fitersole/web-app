@@ -7,7 +7,7 @@
  */
 
 .employees {
-  --employees-accent: var(--brand-primary-500, #1074b9);
+  --employees-accent: var(--brand-primary-500, #0f6e56);
 
   padding-bottom: 24px;
 }
@@ -15,7 +15,7 @@
 // The dark theme reuses the light brand hue, which is too dim on the dark surface,
 // so lighten it toward the text colour.
 :host-context(.dark-theme) .employees {
-  --employees-accent: color-mix(in srgb, var(--brand-primary-100, #5ba2ec) 60%, var(--mat-app-text-color, #fff));
+  --employees-accent: color-mix(in srgb, var(--brand-primary-100, #96ccb8) 60%, var(--mat-app-text-color, #fff));
 }
 
 // The lightened accent needs dark text on the selected status.

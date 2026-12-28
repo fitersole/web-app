@@ -1099,7 +1099,7 @@
       "MATURED": "Termiņš beidzies"
     }
   },
-  "APP_NAME": "Mifos® X WebApp",
+  "APP_NAME": "SoleSoleVaki",
   "Logged in as": "ielogojies Kā",
   "Remember me": "Atceries mani",
   "errors": {
@@ -3271,6 +3271,8 @@
       "Search bar to filter saving products.": "Meklēšanas josla, lai filtrētu saglabāšanas produktus.",
       "Search bar to filter share products.": "Meklēšanas josla, lai filtrētu kopīgotos produktus.",
       "Search bar to filter users": "Meklēšanas josla lietotāju filtrēšanai",
+      "Built for co-operatives and credit unions": "Built for co-operatives and credit unions",
+      "Developed in Fiji": "Developed in Fiji",
       "Secure & Reliable": "Drošs un uzticams",
       "Select Excel File": "Atlasiet Excel failu",
       "Selected Clients": "Izvēlētie klienti",
@@ -5261,6 +5263,7 @@
       "Audit Trail": "Revīzijas taka",
       "Restart Period from Reset Date": "Restartēt periodu no atiestatīšanas datuma",
       "Breach evaluation disabled since": "Pārkāpumu novērtēšana atspējota kopš {{date}}",
+      "SoleSoleVaki": "SoleSoleVaki",
       "Blue": "Zila",
       "Green": "Zaļa",
       "Light Green": "Gaiši zaļa",
@@ -6542,6 +6545,8 @@
       "Please select a delivery method": "Lūdzu, izvēlieties piegādes veidu",
       "Please select a screen report.": "Lūdzu, atlasiet ekrāna pārskatu.",
       "Please update your password": "Lūdzu, atjauniniet savu paroli",
+      "Developed by VPMPCL": "Developed by VPMPCL",
+      "SoleSoleVaki is developed by Victorious People Multi-Purpose Co-operative Limited (VPMPCL), Fiji.": "SoleSoleVaki is developed by Victorious People Multi-Purpose Co-operative Limited (VPMPCL), Fiji.",
       "Powered by": "Darbojas ar",
       "Precedes of": "Iepriekšējie",
       "Preferences for generating account numbers for client": "Preferences kontu numuru ģenerēšanai klientu, kredītu un krājkontiem",

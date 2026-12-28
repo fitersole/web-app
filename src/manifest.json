@@ -1,17 +1,27 @@
 {
-  "short_name": "Mifos® X",
-  "name": "Mifos® X Web App",
+  "short_name": "SoleSoleVaki",
+  "name": "SoleSoleVaki",
   "start_url": "/",
   "scope": "/",
-  "theme_color": "#fff",
-  "background_color": "#fff",
+  "theme_color": "#0a3d2b",
+  "background_color": "#0a3d2b",
   "display": "standalone",
-  "description": "Mifos® X Web App is the default web application built on top of the Apache Fineract® platform for the Mifos® user community leveraging the popular Angular framework.",
+  "description": "SoleSoleVaki is developed by Victorious People Multi-Purpose Co-operative Limited (VPMPCL), Fiji.",
   "icons": [
     {
-      "src": "assets/images/MifosX_logo.png",
-      "sizes": "182x184",
+      "src": "assets/images/brand/solesolevaki-icon-192.png",
+      "sizes": "192x192",
       "type": "image/png"
+    },
+    {
+      "src": "assets/images/brand/solesolevaki-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/brand/solesolevaki-icon-dark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
     }
   ]
 }

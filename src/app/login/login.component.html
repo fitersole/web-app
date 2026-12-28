@@ -7,19 +7,20 @@
 -->
 <!-- Modern Material Design 3 Login Layout -->
 <div class="login-wrapper">
-  <!-- Left Panel - Hero Section (Hidden on tablet and mobile) -->
+  <!-- Left Panel - SoleSoleVaki brand panel (hidden on tablet and mobile) -->
   <div class="hero-panel hide-lt-lg" [class.production-mode]="productionMode">
-    <div class="hero-overlay"></div>
     <div class="hero-content">
-      <!-- Default Mode: Full content -->
-      @if (!productionMode) {
-        <div class="hero-text">
-          <h1 class="hero-title">{{ 'APP_NAME' | translate }}</h1>
-          <p class="hero-subtitle">
-            {{ 'labels.text.A' | translate }}
-            <span class="hero-highlight">{{ 'labels.text.global community' | translate }}</span>
-            {{ 'labels.text.elimination of poverty' | translate }}
-          </p>
+      <div class="hero-text">
+        <img src="assets/images/brand/solesolevaki-icon-light.svg" alt="" aria-hidden="true" class="hero-mark" />
+        <h1 class="hero-title">{{ 'labels.heading.Built for co-operatives and credit unions' | translate }}</h1>
+        <!-- Full developer statement: required wording the first time a page introduces SoleSoleVaki -->
+        <p class="hero-subtitle">
+          {{
+            'labels.text.SoleSoleVaki is developed by Victorious People Multi-Purpose Co-operative Limited (VPMPCL), Fiji.'
+              | translate
+          }}
+        </p>
+        @if (!productionMode) {
           <div class="hero-features">
             <div class="feature-item">
               <fa-icon icon="shield-alt" class="feature-icon"></fa-icon>
@@ -30,33 +31,12 @@
               <span class="feature-text">{{ 'labels.heading.Community Driven' | translate }}</span>
             </div>
             <div class="feature-item">
-              <fa-icon icon="globe" class="feature-icon"></fa-icon>
-              <span class="feature-text">{{ 'labels.heading.Global Impact' | translate }}</span>
+              <fa-icon icon="map-marker-alt" class="feature-icon"></fa-icon>
+              <span class="feature-text">{{ 'labels.heading.Developed in Fiji' | translate }}</span>
             </div>
           </div>
-          <div class="hero-links">
-            <a [href]="'mifosHome' | documentationLink" target="_blank" rel="noopener noreferrer" class="hero-link">
-              {{ 'labels.text.Mifos Initiative' | translate }}
-              <fa-icon icon="external-link-alt" size="sm"></fa-icon>
-            </a>
-            <a
-              [href]="'mifosVolunteer' | documentationLink"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="hero-link"
-            >
-              {{ 'labels.text.Get involved' | translate }}
-              <fa-icon icon="external-link-alt" size="sm"></fa-icon>
-            </a>
-          </div>
-        </div>
-      }
-      <!-- Production Mode: Minimal branding at bottom -->
-      @if (productionMode) {
-        <div class="hero-branding-bottom">
-          <h1 class="hero-title-minimal">{{ 'APP_NAME' | translate }}</h1>
-        </div>
-      }
+        }
+      </div>
     </div>
   </div>
 
@@ -154,6 +134,19 @@
             </div>
           </div>
         }
+
+        <!-- Developer credit line: required at the bottom of the sign-in screen by the co-branding guidelines -->
+        <div class="credit-line">
+          <img
+            [src]="
+              themeDarkEnabled
+                ? 'assets/images/brand/developed-by-vpmpcl-light.svg'
+                : 'assets/images/brand/developed-by-vpmpcl-dark.svg'
+            "
+            [alt]="'labels.text.Developed by VPMPCL' | translate"
+            class="credit-line-image"
+          />
+        </div>
       </div>
 
       <!-- Footer -->
