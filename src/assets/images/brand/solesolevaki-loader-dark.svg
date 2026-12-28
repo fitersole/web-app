@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="-70 -30 208 208" role="img" aria-label="Loading">
+<title>Loading</title>
+<defs><clipPath id="hull"><path d="M-30 118H126C120 134 112 143 98 147C66 157 14 159 -8 150C-19 146 -30 136 -30 118Z"/></clipPath></defs>
+<style>
+  /* The boat rocks on the water while its three figures dip into the hull in turn, the gold
+     light pulses and the wake streams behind. Only transforms and opacity move:
+     the mark's shapes and colours stay exactly as supplied. 1.6s loop. */
+  .bob { animation: bob 1.6s ease-in-out infinite; transform-box: view-box; transform-origin: 48px 140px; }
+  .fig { animation: dip 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+  .f2 { animation-delay: 0.16s; }
+  .f3 { animation-delay: 0.32s; }
+  .glow { animation: glow 1.6s ease-in-out infinite; animation-delay: 0.32s; transform-box: fill-box; transform-origin: 50% 50%; }
+  .wake { animation: wake 1.6s linear infinite; }
+  .w2 { animation-delay: 0.4s; }
+  @keyframes bob {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    25% { transform: translateY(-3px) rotate(-2deg); }
+    75% { transform: translateY(2px) rotate(1.5deg); }
+  }
+  @keyframes dip {
+    0%, 60%, 100% { transform: translateY(0); }
+    25% { transform: translateY(12px); }
+  }
+  @keyframes glow {
+    0%, 60%, 100% { transform: scale(1); opacity: 1; }
+    25% { transform: scale(1.35); opacity: 0.75; }
+  }
+  @keyframes wake {
+    0% { transform: translateX(12px); opacity: 0; }
+    30% { opacity: 1; }
+    100% { transform: translateX(-16px); opacity: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bob, .fig, .glow, .wake { animation: none; }
+  }
+</style>
+<g stroke="#1D9E75" stroke-width="3" stroke-linecap="round">
+  <path class="wake" d="M-46 128H-29.5" stroke-opacity=".5"/>
+  <path class="wake w2" d="M-62 140H-40" stroke-opacity=".3"/>
+</g>
+<g class="bob">
+  <g class="fig f1" fill="#1D9E75"><circle cx="4" cy="46" r="12"/><rect x="-6" y="62" width="20" height="54" rx="10"/></g>
+  <g class="fig f2" fill="#0F6E56"><circle cx="38" cy="22" r="13"/><rect x="27" y="39" width="22" height="77" rx="11"/></g>
+  <g class="fig f3"><g fill="#0A3D2B"><circle cx="74" cy="6" r="14"/><rect x="62" y="24" width="24" height="92" rx="12"/></g><circle class="glow" fill="#C8952A" cx="74" cy="6" r="7"/></g>
+  <path fill="#0A3D2B" d="M-30 118H126C120 134 112 143 98 147C66 157 14 159 -8 150C-19 146 -30 136 -30 118Z"/>
+  <path fill="#C8952A" clip-path="url(#hull)" d="M103.5 118H130V136H116Z"/>
+</g>
+</svg>

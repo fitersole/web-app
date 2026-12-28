@@ -5,3 +5,46 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this
  * file, You can obtain one at http://mozilla.org/MPL/2.0/.
  */
+
+/**
+ * SoleSoleVaki brand tokens.
+ *
+ * Source: SoleSoleVaki and VPMPCL Co-branding Guidelines (Dec 16, 2026), "Colours and fonts".
+ * SoleSoleVaki leads in the app, so the app uses SoleSoleVaki's colours and fonts only; VPMPCL
+ * appears solely through its supplied logo files. VPMPCL's own gold (#E2AC54) and brown are
+ * deliberately absent: the guidelines forbid swapping or matching the two golds.
+ */
+
+/* ############ Main colours (from the guidelines) ################ */
+
+/** Deep green: primary 700, dark surfaces such as the app icon tile. */
+$brand-deep-green: #0a3d2b;
+
+/** Green: primary 500. 6.2:1 against white, so it carries white label text (WCAG AA). */
+$brand-green: #0f6e56;
+
+/** Gold: accent 500. Only 2.7:1 against white, so it is paired with dark text, never white. */
+$brand-gold: #c8952a;
+
+/* ############ Supporting hues (taken from the supplied logo artwork) ################ */
+
+/**
+ * Light green from the light logo variant: primary 100, and the primary hue on dark
+ * surfaces in dark mode (5.6:1 on #424242).
+ */
+$brand-green-light: #96ccb8;
+
+/** Pale green from the light logo variant: tonal containers on light surfaces. */
+$brand-green-tonal: #d0ecdf;
+
+/** Gold tints derived from $brand-gold for the accent palette's 100 / 700 hues. */
+$brand-gold-light: #f1deb4;
+$brand-gold-dark: #9a6f1a;
+
+/* ############ Fonts ################ */
+
+/** Headings. Loaded from Google Fonts in index.html. */
+$brand-heading-font: 'Playfair Display', georgia, serif;
+
+/** Body text. Loaded from Google Fonts in index.html. */
+$brand-body-font: 'Nunito', 'Helvetica Neue', arial, sans-serif;

@@ -72,7 +72,7 @@ export class DepositReceiptExportService {
     const page = document.createElement('section');
     page.setAttribute('aria-hidden', 'true');
     page.style.cssText =
-      'position:fixed;left:-10000px;top:0;width:640px;padding:32px;box-sizing:border-box;background:#fff;color:#111;font:16px/1.6 Roboto,Arial,sans-serif;';
+      'position:fixed;left:-10000px;top:0;width:640px;padding:32px;box-sizing:border-box;background:#fff;color:#111;font:16px/1.6 Nunito,Arial,sans-serif;';
     const append = (parent: HTMLElement, tag: string, text: string, style: string) => {
       const node = document.createElement(tag);
       node.textContent = text;
@@ -80,7 +80,8 @@ export class DepositReceiptExportService {
       parent.appendChild(node);
       return node;
     };
-    append(page, 'h1', 'Mifos X', 'font-size:24px;margin:0;');
+    // Brand name: a proper noun, identical in every locale (see APP_NAME in the translations).
+    append(page, 'h1', 'SoleSoleVaki', 'font-size:24px;margin:0;');
     append(page, 'h2', title, 'font-size:18px;margin:8px 0;');
     append(page, 'p', amount, 'font-size:32px;font-weight:600;margin:0 0 24px;overflow-wrap:anywhere;');
     const details = append(page, 'dl', '', 'margin:0;');

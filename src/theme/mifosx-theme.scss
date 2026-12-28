@@ -11,6 +11,9 @@
 // Custom material palette
 @use 'material-palette' as *;
 
+// SoleSoleVaki brand tokens (colours and fonts)
+@use 'variables' as brand;
+
 // Plus imports for other components in your app.
 @use '../app/home/dashboard/dashboard.component-theme.scss' as *;
 @use '../app/shares/shares-account-view/shares-account-view.component-theme.scss' as *;
@@ -21,8 +24,19 @@
 
 @include mat.all-component-typographies();
 
+// Body text: Nunito, per the SoleSoleVaki brand guidelines.
 $mifosx-typography-level: mat.m2-define-typography-level(
-  $font-family: Roboto,
+  $font-family: brand.$brand-body-font,
+  $font-weight: 400,
+  $font-size: 14px,
+  $line-height: 1.5,
+  $letter-spacing: normal
+);
+
+// Headings: Playfair Display, per the SoleSoleVaki brand guidelines. Same metrics as the body
+// level so swapping the face does not reflow existing layouts.
+$mifosx-heading-level: mat.m2-define-typography-level(
+  $font-family: brand.$brand-heading-font,
   $font-weight: 400,
   $font-size: 14px,
   $line-height: 1.5,
@@ -41,14 +55,15 @@ $mifosx-color-config: (
 );
 
 $mifosx-typography: mat.m2-define-typography-config(
+  $font-family: brand.$brand-body-font,
   $body-1: $mifosx-typography-level,
   $body-2: $mifosx-typography-level,
-  $headline-1: $mifosx-typography-level,
-  $headline-2: $mifosx-typography-level,
-  $headline-3: $mifosx-typography-level,
-  $headline-4: $mifosx-typography-level,
-  $headline-5: $mifosx-typography-level,
-  $headline-6: $mifosx-typography-level,
+  $headline-1: $mifosx-heading-level,
+  $headline-2: $mifosx-heading-level,
+  $headline-3: $mifosx-heading-level,
+  $headline-4: $mifosx-heading-level,
+  $headline-5: $mifosx-heading-level,
+  $headline-6: $mifosx-heading-level,
   $button: $mifosx-typography-level
 );
 
@@ -85,8 +100,10 @@ $mifosx-app-theme: mat.m2-define-light-theme(
 
 /* ################################## Dark theme ################################### */
 
+// Dark mode takes hue 100 (the light brand green) as its default primary: hue 500 is only
+// 1.6:1 on the dark surfaces, which left primary text buttons and links unreadable.
 $mifosx-dark-color-config: (
-  primary: mat.m2-define-palette($dark-primary-palette),
+  primary: mat.m2-define-palette($dark-primary-palette, 100, 100, 700),
   accent: mat.m2-define-palette($dark-accent-palette),
   warn: mat.m2-define-palette(mat.$m2-red-palette)
 );

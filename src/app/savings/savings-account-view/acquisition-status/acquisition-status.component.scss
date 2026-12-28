@@ -8,7 +8,7 @@
 
 :host {
   /* Mifos blue, defined for both themes in src/theme/_material-web.scss. */
-  --acquisition-primary: var(--md-sys-color-primary, #1074b9);
+  --acquisition-primary: var(--md-sys-color-primary, #0f6e56);
   --acquisition-completed: var(--ds-paid, #2e7d32);
   --acquisition-blocked: var(--ds-alert, #c62828);
   --acquisition-pending: var(--ds-text-2, #4a6785);

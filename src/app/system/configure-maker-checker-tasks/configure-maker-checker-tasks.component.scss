@@ -7,7 +7,7 @@
  */
 
 .tasks-page {
-  --tasks-accent: var(--brand-primary-500, #1074b9);
+  --tasks-accent: var(--brand-primary-500, #0f6e56);
   --tasks-changed: var(--mat-sys-tertiary, #b26a00);
 
   padding-bottom: 24px;
@@ -16,7 +16,7 @@
 // The dark theme reuses the light brand hue, which is too dim on the dark surface,
 // so lighten it toward the text colour.
 :host-context(.dark-theme) .tasks-page {
-  --tasks-accent: color-mix(in srgb, var(--brand-primary-100, #5ba2ec) 60%, var(--mat-app-text-color, #fff));
+  --tasks-accent: color-mix(in srgb, var(--brand-primary-100, #96ccb8) 60%, var(--mat-app-text-color, #fff));
   --tasks-changed: #ffb74d;
 }
 

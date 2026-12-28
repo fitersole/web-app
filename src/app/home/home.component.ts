@@ -81,6 +81,8 @@ export class HomeComponent implements OnInit, AfterViewInit {
   username: string;
   /** Tenant name */
   tenant: string;
+  /** SoleSoleVaki app logo; dark mode swaps in the light variant (see `_dark_content.scss`). */
+  static readonly BRAND_LOGO = 'assets/images/brand/solesolevaki-logo-dark.svg';
   /** Activity Form. */
   activityForm: any;
   /** Search Text. */
@@ -296,6 +298,17 @@ export class HomeComponent implements OnInit, AfterViewInit {
       return;
     }
     target.onerror = null;
-    target.src = `assets/images/default_home.png`;
+    target.src = HomeComponent.BRAND_LOGO;
+  }
+
+  /**
+   * Home card image: a tenant's own `<tenant>_home.png` when it has one, otherwise the
+   * SoleSoleVaki logo (also the fallback when the tenant image is missing).
+   * @returns {string} Image path.
+   */
+  get homeLogo(): string {
+    return this.tenant && this.tenant !== 'default'
+      ? `assets/images/${this.tenant}_home.png`
+      : HomeComponent.BRAND_LOGO;
   }
 }

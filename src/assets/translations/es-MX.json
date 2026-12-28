@@ -1099,7 +1099,7 @@
       "MATURED": "Vencida"
     }
   },
-  "APP_NAME": "Mifos® X WebApp",
+  "APP_NAME": "SoleSoleVaki",
   "Logged in as": "Conectado como",
   "Remember me": "Recordar me",
   "errors": {
@@ -3287,6 +3287,8 @@
       "Search bar to filter saving products.": "Barra de búsqueda para filtrar productos de ahorro.",
       "Search bar to filter share products.": "Barra de búsqueda para filtrar productos de acciones.",
       "Search bar to filter users": "Barra de búsqueda para filtrar usuarios",
+      "Built for co-operatives and credit unions": "Built for co-operatives and credit unions",
+      "Developed in Fiji": "Developed in Fiji",
       "Secure & Reliable": "Seguro y Confiable",
       "Select Excel File": "Seleccionar archivo de Excel",
       "Selected Clients": "Clientes seleccionados",
@@ -5263,6 +5265,7 @@
       "Audit Trail": "Registro de auditoría",
       "Restart Period from Reset Date": "Reiniciar el período desde la fecha de reinicio",
       "Breach evaluation disabled since": "Evaluación de incumplimiento deshabilitada desde el {{date}}",
+      "SoleSoleVaki": "SoleSoleVaki",
       "Blue": "Azul",
       "Green": "Verde",
       "Light Green": "Verde claro",
@@ -6559,6 +6562,8 @@
       "Please select a delivery method": "Por favor seleccione un método de entrega",
       "Please select a screen report.": "Seleccione un reporte de pantalla.",
       "Please update your password": "Por favor actualiza tu contraseña",
+      "Developed by VPMPCL": "Developed by VPMPCL",
+      "SoleSoleVaki is developed by Victorious People Multi-Purpose Co-operative Limited (VPMPCL), Fiji.": "SoleSoleVaki is developed by Victorious People Multi-Purpose Co-operative Limited (VPMPCL), Fiji.",
       "Powered by": "Impulsado por",
       "Precedes of": "Precede de",
       "Preferences for generating account numbers for client": "Preferencias para generar números de cuenta para cuentas de clientes, Créditos y ahorros",

@@ -41,7 +41,6 @@ import { AuthService } from './zitadel/auth.service';
 import { environment } from '../environments/environment';
 import { CallbackComponent } from './zitadel/callback/callback.component';
 import { OAuthModule } from 'angular-oauth2-oidc';
-import { provideLottieOptions } from 'ngx-lottie';
 import { CustomMissingTranslationHandler } from './core/translation/missing-translation.handler';
 
 @NgModule({
@@ -85,9 +84,6 @@ import { CustomMissingTranslationHandler } from './core/translation/missing-tran
       useClass: !environment.OIDC.oidcServerEnabled ? TokenInterceptor : ZitadelTokenInterceptor,
       multi: true
     },
-    provideLottieOptions({
-      player: () => import('lottie-web')
-    }),
     {
       provide: MatPaginatorIntl,
       useClass: MifosxPaginatorIntl

@@ -1099,7 +1099,7 @@
       "MATURED": "Imekomaa"
     }
   },
-  "APP_NAME": "Mifos® X WebApp",
+  "APP_NAME": "SoleSoleVaki",
   "Logged in as": "Imeingia kama",
   "Remember me": "Nikumbuke",
   "errors": {
@@ -3270,6 +3270,8 @@
       "Search bar to filter saving products.": "Upau wa utafutaji ili kuchuja bidhaa za kuhifadhi.",
       "Search bar to filter share products.": "Upau wa utafutaji ili kuchuja bidhaa za kushiriki.",
       "Search bar to filter users": "Upau wa utafutaji ili kuchuja watumiaji",
+      "Built for co-operatives and credit unions": "Built for co-operatives and credit unions",
+      "Developed in Fiji": "Developed in Fiji",
       "Secure & Reliable": "Salama na ya Kuaminika",
       "Select Excel File": "Chagua Faili ya Excel",
       "Selected Clients": "Wateja Waliochaguliwa",
@@ -5261,6 +5263,7 @@
       "Audit Trail": "Njia ya Ukaguzi",
       "Restart Period from Reset Date": "Anza upya kipindi kutoka tarehe ya uwekaji upya",
       "Breach evaluation disabled since": "Tathmini ya ukiukaji imezimwa tangu {{date}}",
+      "SoleSoleVaki": "SoleSoleVaki",
       "Blue": "Bluu",
       "Green": "Kijani",
       "Light Green": "Kijani hafifu",
@@ -6542,6 +6545,8 @@
       "Please select a delivery method": "Tafadhali chagua njia ya kuwasilisha",
       "Please select a screen report.": "Tafadhali chagua ripoti ya skrini.",
       "Please update your password": "Tafadhali sasisha nenosiri lako",
+      "Developed by VPMPCL": "Developed by VPMPCL",
+      "SoleSoleVaki is developed by Victorious People Multi-Purpose Co-operative Limited (VPMPCL), Fiji.": "SoleSoleVaki is developed by Victorious People Multi-Purpose Co-operative Limited (VPMPCL), Fiji.",
       "Powered by": "Imeendeshwa na",
       "Precedes of": "Hutangulia",
       "Preferences for generating account numbers for client": "Mapendeleo ya kutengeneza nambari za akaunti za mteja, mkopo na akaunti za akiba",
