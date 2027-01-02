@@ -4,6 +4,11 @@ on:
   push:
     branches: [solesolevaki]
   workflow_dispatch:
+    inputs:
+      open_bump_pr:
+        description: Open or update the image bump PR in the infra repo
+        type: boolean
+        default: false
 
 env:
   AWS_REGION: ap-southeast-2
@@ -31,6 +36,7 @@ jobs:
         uses: aws-actions/amazon-ecr-login@4e2d8e39d7a39068ab482ed3757ebcfbe06f5e47 # v2.2.1
 
       - name: Build and push image
+        id: push
         env:
           REGISTRY: ${{ steps.login-ecr.outputs.registry }}
         run: |
@@ -43,3 +49,17 @@ jobs:
             echo "- URI: \`$IMAGE\`"
             echo "- Digest: \`$DIGEST\`"
           } >> "$GITHUB_STEP_SUMMARY"
+          echo "image=$IMAGE@$DIGEST" >> "$GITHUB_OUTPUT"
+
+      - name: Dispatch image bump
+        if: github.event_name == 'workflow_dispatch' && inputs.open_bump_pr
+        env:
+          GH_TOKEN: ${{ secrets.IMAGE_BUMP_TOKEN }}
+          IMAGE: ${{ steps.push.outputs.image }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::secret IMAGE_BUMP_TOKEN is empty or not set in this repo"
+            exit 1
+          fi
+          jq -n --arg image "$IMAGE" '{event_type: "image-bump", client_payload: {env: "development", component: "webapp", image: $image}}' |
+            gh api repos/FITER1/solesolevaki-infra/dispatches --input -
